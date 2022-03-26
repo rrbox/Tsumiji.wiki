@@ -59,6 +59,9 @@ extension Attribute {
     static let red: Attribute = [.fontColor: UIColor.red]
 }
 
+// "tsumiji" -> .hiragino + .red
+// "tsumiji_2" -> .hiragino
+// "tsumiji_3" -> .hiraginoBoldRed
 let attributedString = Editor()
     .font(.hiragino).font(.red).text("tsumiji").fontEnd().text("tsumiji_2").fontEnd()
     .font(.hiraginoBoldRed).text("tumiji_3").fontEnd()
