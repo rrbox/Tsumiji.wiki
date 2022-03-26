@@ -55,10 +55,11 @@ let attributedString = Editor()
 ``` swift
 extension Attribute {
     static let hiragino: Attribute = [.fontName: "HiraginoSans-W0"]
+    static let hiraginoBoldRed: Attribute = [.fontName: "HiraginoSans-W9", .fontColor: UIColor.red]
     static let red: Attribute = [.fontColor: UIColor.red]
 }
 
 let attributedString = Editor()
-    .font(.hriagino).font(.red).text("tsumiji").fontEnd.text("tsumiji_2").fontEnd()
+    .font(.hiragino).font(.red).text("tsumiji").fontEnd().text("tsumiji_2").fontEnd()
     .product
 ```
