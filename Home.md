@@ -46,8 +46,9 @@ extension Attribute {
     static let red: Attribute = [.fontColor: UIColor.red]
 }
 
-Editor()
+let attributedString = Editor()
     .font(.red).text("tsumiji").fontEnd.text("tsumiji_2")
+    .product
 ```
 
 ### 複数のフォントを組み合わせる
@@ -57,6 +58,7 @@ extension Attribute {
     static let red: Attribute = [.fontColor: UIColor.red]
 }
 
-Editor()
+let attributedString = Editor()
     .font(.hriagino).font(.red).text("tsumiji").fontEnd.text("tsumiji_2").fontEnd()
+    .product
 ```
