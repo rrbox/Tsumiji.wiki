@@ -19,21 +19,21 @@ Editor()
 
 ``` swift
 Editor()
-    .font([.fontColor: UIColor.red]).text("tsumiji").fontEnd
+    .font([.fontColor: UIColor.red]).text("tsumiji").fontEnd()
 ```
 
 ### レッスン 4 - さらにテキストを追加していく
 
 ``` swift
 Editor()
-    .font([.fontColor: UIColor.red]).text("tsumiji").fontEnd.text("tsumiji_2")
+    .font([.fontColor: UIColor.red]).text("tsumiji").fontEnd().text("tsumiji_2")
 ```
 
 ### レッスン 5 - NSAttributedString のインスタンスを受け取る
 
 ``` swift
 let attributedString = Editor()
-    .font([.fontColor: UIColor.red]).text("tsumiji").fontEnd.text("tsumiji_2")
+    .font([.fontColor: UIColor.red]).text("tsumiji").fontEnd().text("tsumiji_2")
     .product
 ```
 
@@ -47,7 +47,7 @@ extension Attribute {
 }
 
 let attributedString = Editor()
-    .font(.red).text("tsumiji").fontEnd.text("tsumiji_2")
+    .font(.red).text("tsumiji").fontEnd().text("tsumiji_2")
     .product
 ```
 
