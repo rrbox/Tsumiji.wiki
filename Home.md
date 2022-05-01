@@ -17,6 +17,8 @@ Editor()
 
 ### レッスン 3 - 追加したテキストにフォントを指定する
 
+font メソッドと fontEnd メソッドでテキストを挟みます.
+
 ``` swift
 Editor()
     .font([.fontColor: UIColor.red]).text("tsumiji").fontEnd()
